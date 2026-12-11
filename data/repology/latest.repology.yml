@@ -90,6 +90,21 @@
     - nix@dotlambda.de
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: calendar-cli
+  visiblename: calendar-cli
+  version: 1.0.3
+  origversion: null
+  status: newest
+  summary: Simple command-line CalDav client
+  maintainers:
+    - nix@dotlambda.de
+    - fedi.jamoussi@protonmail.ch
+    - ethan@ethancedwards.com
+    - phanirithvij2000@gmail.com
+    - prc.zhao@outlook.com
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_unstable
   srcname: calendar-cli
   visiblename: calendar-cli
