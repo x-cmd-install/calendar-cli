@@ -24,6 +24,16 @@ Total: **1,388** lines of code across **18** files in the top 5 languages.
 | Makefile | 38 | 0 | 8 | 1 |
 | Markdown | 0 | 486 | 138 | 4 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.3 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (0/10) — 0 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (1/10) — Found 3/24 approved changesets -- score normalized to 1
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/tobixen/calendar-cli>
@@ -46,20 +56,12 @@ Total: **1,388** lines of code across **18** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-26 | 1 | 0 | 0 | 0 | 0 | 0 |
-
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/calendar-cli). **4** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.0.3` | ✅ latest |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-28 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -70,4 +72,4 @@ Install metadata for calendar-cli lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:19:32Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:11:20Z._
