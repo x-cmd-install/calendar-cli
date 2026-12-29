@@ -128,3 +128,28 @@
   origversion: null
   status: newest
   summary: Simple command-line CalDav client, for adding and browsing calendar items, todo list items, etc.
+- repo: vaur
+  srcname: calendar-cli
+  binname: calendar-cli
+  visiblename: calendar-cli
+  version: 1.0.3
+  origversion: 1.0.3-1
+  status: newest
+  summary: A caldav client for calendar and task management
+  maintainers:
+    - tobixen@aur
+    - fauxmight@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: calendar-cli-git
+  binname: calendar-cli-git
+  visiblename: calendar-cli-git
+  version: r286.2dd2577
+  origversion: r286.2dd2577-2
+  status: rolling
+  summary: calendar-cli is a caldav client for calendar and task management
+  maintainers:
+    - fauxmight@aur
+  licenses:
+    - GPL
